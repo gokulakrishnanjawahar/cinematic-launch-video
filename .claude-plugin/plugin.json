@@ -1,0 +1,10 @@
+{
+  "name": "launch-video",
+  "version": "1.0.0",
+  "description": "Turns a company name into a cinematic launch video: research, story, kinetic type, 3D, an original score, voiceover, sound and a finished 1080p60 film.",
+  "author": { "name": "Gokulakrishnan Jawahar" },
+  "homepage": "https://github.com/gokulakrishnanjawahar/cinematic-launch-video",
+  "repository": "https://github.com/gokulakrishnanjawahar/cinematic-launch-video",
+  "license": "MIT",
+  "keywords": ["video", "launch", "motion-graphics", "marketing", "animation"]
+}

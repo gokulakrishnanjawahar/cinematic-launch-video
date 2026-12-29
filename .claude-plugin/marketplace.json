@@ -1,0 +1,8 @@
+{
+  "name": "cinematic-launch-video",
+  "owner": { "name": "Gokulakrishnan Jawahar" },
+  "description": "A skill that turns a company name into a cinematic launch video.",
+  "plugins": [
+    { "name": "launch-video", "source": "./", "description": "Turns a company name into a cinematic launch video." }
+  ]
+}
